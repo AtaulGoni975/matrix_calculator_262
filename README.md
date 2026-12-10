@@ -124,7 +124,7 @@ This project was developed collaboratively by three team members.
 |---|---|
 | [Samin](https://github.com/SaminYeser) | Matrix Addition, Subtraction, and Transpose |
 | [Saqib](https://github.com/SaQ1B-a) | Matrix Multiplication |
-| [Your Name](https://github.com/AtaulGoni975) | Matrix Identification and Operation History |
+| [Ataul](https://github.com/AtaulGoni975) | Matrix Identification and Operation History |
 
 Each member worked on a different part of the project, and the individual implementations were combined into a single menu-driven Matrix Calculator.
 
